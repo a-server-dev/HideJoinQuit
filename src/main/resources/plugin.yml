@@ -1,0 +1,5 @@
+name: HideJoinQuit
+version: '${version}'
+main: hidejoinquit.HideJoinQuit
+api-version: '26.3'
+description: 参加・退出・キックのメッセージを消す
